@@ -1,0 +1,30 @@
+class MarksThread extends Thread {
+ public void run() {
+  System.out.println("Calculating Marks");
+ }
+  }
+
+class GradeThread extends Thread {
+public void run() {
+System.out.println("Printing Grades");
+}
+ }
+
+class AttendanceThread extends Thread {
+public void run() {
+System.out.println("Checking Attendance");
+ }
+  }
+
+public class Main {
+ public static void main(String[] args) {
+
+MarksThread t1 = new MarksThread();
+GradeThread t2 = new GradeThread();
+AttendanceThread t3 = new AttendanceThread();
+
+ t1.start();
+ t2.start();
+ t3.start();
+  }
+    }
