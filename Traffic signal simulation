@@ -1,0 +1,31 @@
+class RedSignal extends Thread{
+public void run() {
+System.out.println ("Red Signal Stop");
+}
+ }
+
+class YellowSignal extends Thread{
+public void run() {
+System.out.println("Yellow Signal Ready");
+}
+ }
+
+class GreenSignal extends Thread{
+public void run() {
+System.out.println("Green Signal Go");
+}
+ }
+
+public class Main{
+public static void main(String[]args) {
+
+RedSignal r = new RedSignal();
+YellowSignal y = new YellowSignal();
+GreenSignal g = new GreenSignal ();
+
+r.start();
+y.start();
+g.start();
+
+}
+ }
